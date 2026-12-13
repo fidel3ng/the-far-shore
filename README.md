@@ -4,7 +4,7 @@ An interactive winter experience on a floating island beneath a procedural galax
 
 ## Open
 
-Visit the published [GitHub Pages site](https://ysjyynq.github.io/the-far-shore/). To preview locally, open the website folder in VS Code and launch `index.html` with Live Server.
+To preview locally, open the website folder in VS Code and launch `index.html` with Live Server.
 
 ## Credits
 
